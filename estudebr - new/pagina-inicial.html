@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.6">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="pagina-inicial.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <div class="navbar">
+                <a href="pagina-inicial.html">Inicio</a>
+                <a href="sobrenos.html">Sobre Nós</a>
+                <a href="contatos.html">Contatos</a>
+            </div>
+            
+            <button class="button" onclick="irParaRegistro()">Registra-se</button>
+            <button class="button" onclick="irParaLogin()">Login</button>
+            
+            <script>
+                function irParaRegistro()
+                {
+                    window.Location.href = "cadastro.html";
+                }
+                function irParaLogin()
+                {
+                    window.Location.href = "login.html";
+                }
+            </script>
+
+            </nav>
+        </header>
+    </body>

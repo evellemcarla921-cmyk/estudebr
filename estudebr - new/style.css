@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+
+:root {
+  --bg-color: #1e1e2f;
+  --box-color: #2a2a40;
+  --text-color: #ffffff;
+  --button-color: #ff4fa3;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 50px;
+  background-color: var(--box-color);
+  display: flex;
+  align-items: center;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  position: relative;
+  color: var(--button-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: var(--button-color);
+  border-radius: 5px;
+  transform: translateY(10px);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.navbar a:hover::after {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+
+.btn-global {
+  background: var(--button-color);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-global:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px var(--button-color);
+}
+
+.btn-global:active {
+  transform: scale(0.96);
+}
+
+.wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  background: var(--box-color);
+  padding: 30px;
+  border-radius: 15px;
+
+  border: 2px solid var(--button-color);
+
+  box-shadow:
+    0 0 10px var(--button-color),
+    0 0 20px var(--button-color);
+
+  backdrop-filter: blur(10px);
+
+  transition: transform 0.3s ease;
+}
+
+.form:hover {
+  transform: translateY(-3px);
+}
+
+.form h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--button-color);
+}
+
+
+.input-box {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+ .input-box input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  outline: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+body.light .input-box input {
+  border: 1px solid rgba(0, 0, 0, 0.15); 
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.input-box input::placeholder {
+  color: #888;
+}
+
+
+.input-box input:focus {
+  border: 1px solid var(--button-color);
+  box-shadow: 0 0 8px var(--button-color);
+}
+
+.input-box input:focus {
+  box-shadow: 0 0 10px var(--button-color);
+}
+
+.input-box i {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  color: var(--button-color);
+}
+
+
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.remember-forgot a {
+  color: var(--button-color);
+  text-decoration: underline;
+}
+
+.login-btn {
+  display: block;
+  width: 100%; 
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: var(--button-color);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+}
+
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px var(--button-color);
+}
+
+
+.login-btn:active {
+  transform: scale(0.96);
+}
+
+.theme-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.theme-buttons button {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  cursor: pointer;
+
+  transition: transform 0.2s ease;
+}
+
+.theme-buttons button:hover {
+  transform: scale(1.2);
+}
+
+.theme-buttons button.active {
+  border: 2px solid var(--button-color);
+  box-shadow: 0 0 10px var(--button-color);
+}
