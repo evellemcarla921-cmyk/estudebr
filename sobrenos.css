@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+body::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 50px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar a {
+  position: relative;
+  font-size: 16px;
+  color: #FF0090;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: #FF0090;
+  border-radius: 5px;
+  transform: translateY(10px);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.navbar a:hover::after {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.btn-global {
+  background: #FF0090;
+  color: black;
+  border: none; 
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-global:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px;
+}
+
+.btn-global:active {
+  transform: scale(0.97);
+}
+
+h1 {
+    font-size: 20px;
+    color: white;
+    margin-top: 10vh;
+}
+
+h1 span {
+    color: #FF0090;
+    text-shadow: 0 0 10px #FF0090;
+}
+
+.typewriter {
+    font-size: 18px;
+    color: white;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #0a0a0a 0%, #140a18 50%, #ff4fa3 100%);
+    overflow: hidden;
+}
+
+.main-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+
+.container {
+    max-width: 600px;
+}
+
+.imagem {
+    max-width: 500px;
+    border-radius: 20px;
+}
+
+.imagem, img{
+    max-height: 600px;
+    float: right;
+} 

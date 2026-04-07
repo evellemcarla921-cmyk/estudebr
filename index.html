@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <link rel="stylesheet" href="style.css">
+     <title>Login</title>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-links">
+                <a href="#">Início</a>
+                <a href="sobrenos.html">Sobre nós</a>
+                <a href="contatos.html">Contatos</a>
+            </div>
+      
+        <button class="btn-global" onclick="irPara('cadastro.html')">Registro</button>
+        <script>
+            function irPara(url) {
+                    window.location.href = url;
+                }
+        </script>
+        </nav>
+    </header>
+
+    <div class="wrapper">
+        <form class="form">
+            <h1>Login</h1>
+
+            <div class="input-box">
+                <input type="text" placeholder="Email" required>
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Senha" required>
+                <i class="fa-solid fa-lock"></i>
+            </div>
+            
+            <div class="remember-forgot">
+                <label>
+                    <input type="checkbox"> Lembrar-me
+                </label>
+                <a href="#">Esqueceu a senha?</a>
+            </div><br>
+           <button class="btn-global">Entrar</button>
+        </form>
+    </div>
+
+    
+    <div class="theme-buttons">
+       <div class="theme-buttons">
+       <button onclick="setTheme('branco', this)" style="background:white;"></button>
+       <button onclick="setTheme('preto', this)" style="background:black;"></button>
+       <button onclick="setTheme('rosa', this)" style="background:pink;"></button>
+       <button onclick="setTheme('azul', this)" style="background:blue;"></button>
+</div> 
+    </div>
+    <script src="main.js"></script>
+
+</body>
+</html>

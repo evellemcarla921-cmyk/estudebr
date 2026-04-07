@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+:root {
+  --bg-color: #1e1e2f;
+  --box-color: #2a2a40;
+  --text-color: #ffffff;
+  --button-color: #007bff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  background: var(--bg-color);
+  color: var(--text-color);
+  position: relative;
+}
+
+body::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 50px;
+  background-color: var(--box-color);
+  display: flex;
+  align-items: center;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar a {
+  position: relative;
+  font-size: 16px;
+  color: var(--button-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: var(--button-color);
+  border-radius: 5px;
+  transform: translateY(10px);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.navbar a:hover::after {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.btn-global {
+  background: var(--button-color);
+  color: white;
+  border: none; 
+
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-right: 10px;
+  height: 40px;
+  width: 200px;
+}
+
+.btn-global:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px var(--button-color);
+}
+
+.btn-global:active {
+  transform: scale(0.97);
+}
+
+.logo h1 {
+    color: var(--button-color);
+    font-size: 28px;
+    margin-bottom: 25px;
+    text-align: center;
+    margin-top: -300px;
+    margin-right: -320px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 80px;
+}
+.form-box {
+    width: 320px;
+    padding: 25px;
+    border-radius: 20px;
+    transform: translateY(-15px);
+    color: var(--text-color);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px var(--button-color), 0 0 20px var(--button-color), 0 0 40px var(--button-color);
+}
+
+
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--button-color);
+    margin-top: -14px;
+}
+
+
+.input-box input { 
+    width: 100%;
+    padding: 10px 10px 10px 30px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    outline: none;
+
+    background: var(--box-color);
+    color: var(--text-color);
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.input::placeholder {
+    color: #ffffff;
+}
+
+.input-box input:focus {
+    border: 1px solid var(--button-color);
+    box-shadow: 0 0 5px var(--button-color);
+}
+
+.login-btn {
+  display: block;
+  margin: 15px auto;
+  padding: 12px 25px;
+  width: 100%;
+  max-width: 250px;
+  border: none;
+  border-radius: 12px;
+  background: var(--button-color);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px var(--button-color);
+}
+
+
+.login-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  transition: 0.5s;
+}
+
+.login-btn:hover::after {
+  left: 100%;
+}
+
+
+.login-btn::before {
+  content: '';
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  left: var(--x);
+  top: var(--y);
+  background: radial-gradient(circle, var(--button-color) 0%, transparent 80%);
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.login-btn:hover::before {
+  opacity: 0.3;
+}
+
+
+.theme-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 12px;
+  z-index: 999;
+}
+
+.theme-buttons button {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-buttons button:hover {
+  transform: translateY(-5px) scale(1.15);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.theme-buttons button.active {
+  transform: scale(1.3);
+  border: 2px solid var(--button-color);
+  box-shadow: 0 0 12px var(--button-color),
+              0 0 25px var(--button-color);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 10px var(--button-color);
+  }
+  50% {
+    box-shadow: 0 0 20px var(--button-color);
+  }
+  100% {
+    box-shadow: 0 0 10px var(--button-color);
+  }
+}
